@@ -1,4 +1,13 @@
 ! [General Filter] !
+||accounts.google.com/gsi/*
+$removeparam=si,domain=m.youtube.com|youtube.com|youtu.be
+$removeparam=featrue,domain=m.youtube.com|youtube.com|youtu.be
+$removeparam=pp,domain=m.youtube.com|youtube.com|youtu.be
+!$removeparam=v,domain=m.youtube.com|youtube.com|youtu.be
+$removeparam=t,domain=x.com|twtter.com
+||analytics.twitter.com/*
+||t.co/*
+
 
 
 
